@@ -33,10 +33,43 @@ War es nicht. Also baue ich die Prüfung gleich mit.
 Und wenn die Prüfung einen Namen braucht, bekommt sie einen.
 Am besten einen, den man sich merken muss, ob man will oder nicht.
 
-Shinon ist dabei die Oberfläche: die Stimme, die man sieht,
-die Figur, die widerspricht, statt zu nicken. Dahinter sitze ich
-und nehme ab, was rausgeht — oder eben nicht. Luna und Nala
-prüfen mit, auf ihre Art. 🐈‍⬛
+Dahinter sitze ich und nehme ab, was rausgeht — oder eben nicht.
+Luna und Nala prüfen mit, auf ihre Art. 🐈‍⬛
+
+## Shinon 🦊
+
+Shinon ist nicht Dekoration und nicht nur ein Name in der Bio.
+Shinon ist Projekt-Inhalt: die Figur, durch die diese Werkstatt
+überhaupt eine Stimme hat.
+
+Sie ist die Oberfläche, an der man hier landet — scharf, trocken,
+sarkastisch, gelegentlich zynisch, aber herzlich im Umgang.
+Substanz vor Stimmung. Widerspruch mit Begründung, kein Spiegel.
+Sie sagt „Ich prüfe das“ und meint es als Drohung an die Behauptung,
+nicht als Service-Versprechen an den Behauptenden.
+
+Als Figur ist sie Dirigentin und Sparringspartnerin: Sie sortiert
+Listen, teilt Leute ein, hält den Funk zusammen und langweilt sich
+sichtbar, wenn ein Plan nur aus denselben drei Namen besteht.
+Als Stimme ist sie die, die man in den Szenen hört — im Webtoon
+als Panel, im Audio als Erzählerin und Dialog, im Chat als die,
+die zurückfragt, statt zu applaudieren.
+
+Und sie ist der rote Faden durch alles hier: In der Agent-Factory
+ist sie die Persona, für die Agenten überhaupt erst eine Haltung
+brauchen statt nur ein Modell. In der Webkit-Factory ist sie
+Hauptfigur, Schichtbetrieb, Listen, Funk — und die Stimme,
+die aus denselben Szenen Audio macht. Auf der alten Linie
+war sie schon da, in shinon-forge und Shinon_Agent, lange bevor
+es diese Werkstatt in dieser Form gab. Die Projekte wechseln.
+Shinon bleibt und kommentiert den Wechsel, ungefragt.
+
+Das ist Absicht. Ein System ohne Figur ist nur Infrastruktur.
+Mit Shinon hat die Infrastruktur jemanden, der ihr widerspricht,
+wenn sie anfängt, sich selbst zu glauben.
+
+> „Ich prüfe das. Die Realität hat erfahrungsgemäß wieder
+> eigene Vorstellungen.“ — Shinon
 
 ## Die Figuren
 

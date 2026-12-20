@@ -1,153 +1,121 @@
 <div align="center">
 
-![Vannon Werkstatt](assets/banner.svg)
+![Vannon](assets/banner.svg)
 
-# Vannon 🦊⚙️
+</div>
+
+# Vannon 🦊
 
 **Shinon ist Oberfläche einer Werkstatt.**
 Mit KI bearbeitet, Abnahme durch Mensch im Hintergrund. Historie sichtbar.
 
-> Created by **VANNON** — Volatile Agent Needing No Other Nonsense.
-> Never Overly Nice, Never Average.
+Created by **VANNON** — Volatile Agent Needing No Other Nonsense.
+Never Overly Nice, Never Average.
 
-![Lokal](https://img.shields.io/badge/lokal-zuerst-19d3da?style=for-the-badge)
-![Gates](https://img.shields.io/badge/Gates-statt_Gef%C3%BChle-ff5470?style=for-the-badge)
-![Belege](https://img.shields.io/badge/Belege-statt_Prosa-ffb454?style=for-the-badge)
-![KI](https://img.shields.io/badge/mit_KI_bearbeitet-menschlich_abgenommen-37e08b?style=for-the-badge)
+Ja, das ist ein Akronym. Nein, es wird nicht besser. Es wird nur mehr:
 
-</div>
+> **V**ery **A**nnoyed, **N**ow **N**aming **O**ther **N**onsense.
+> **V**erifies **A**gents, **N**ever **N**ods **O**n **N**othing.
+> **V**orläufig **A**lles **N**och **N**icht **O**hne **N**achweis.
 
-Ich baue lokale Systeme, die Agenten **nicht glauben, sondern prüfen**.
-Ein Auftrag rein, Belege raus. Prosa ist kein Beleg, ein Skip kein grüner Haken,
-und „alle Tests grün“ ist kein Beweis, dass ein Test lief.
-
-![Werkstatt-Architektur](assets/werkstatt.svg)
-
-```mermaid
-flowchart LR
-    A[Auftrag / Contract] --> B[Agenten delegieren]
-    B --> C[Evil Twin falsifiziert]
-    C -->|Beleg hält| D[Gate grün]
-    C -->|Behauptung fällt| E[Gate rot · nicht ausliefern]
-    D --> F[Historie sichtbar]
-    E --> B
-```
+Wer bei mir ein Projekt findet, findet fast immer zuerst einen Namen,
+der zu gut klang, um ihn wegzuwerfen, und dann den Versuch,
+ihn nachträglich zu verdienen. Das ist kein Branding. Das ist ein Muster.
 
 ---
 
-## 🔧 Die Werkstatt — aktuelle Linie
+Ich bin der Mensch hinter dieser Werkstatt. Kein Team, keine Firma,
+kein Produkt mit Roadmap als Werbung. Ich baue nachts an Dingen,
+die mich tagsüber genervt haben — meistens, weil irgendein Agent
+sehr überzeugend behauptet hat, etwas sei fertig, geprüft oder wahr.
 
-| Projekt | Was es ist | Kern |
-|---|---|---|
-| **[Agent-Factory](https://github.com/vannon-Art/agent-factory)** | Lokale Agenten-Runtime: Daemon, SQLite, HTTP-API, MCP, Web-Leitstand | Hierarchische Delegation, Contracts als prüfbare Abschlussbedingungen, Evidenz statt Fertig-Meldungen |
-| **[Webkit-Factory](https://github.com/vannon-Art/Webkit-Factory)** | Vertikale Webtoon-Engine: Contract → Plan → Canvas → PDF | Kapitel 01, 52 Panels, Story-Graph, Konsistenz-QA — plus **Audio Studio** |
-| **[factory-assets](https://github.com/vannon-Art/factory-assets)** | Sortierter Asset-Store für die Webtoon-Pipeline | Cutouts, Hintergründe, Props, FX, Fonts, Paletten · KI-generiert · CC BY 4.0 |
+War es nicht. Also baue ich die Prüfung gleich mit.
+Und wenn die Prüfung einen Namen braucht, bekommt sie einen.
+Am besten einen, den man sich merken muss, ob man will oder nicht.
 
-### 🎧 Audio Studio — eine Quelle, zwei Formate
+Shinon ist dabei die Oberfläche: die Stimme, die man sieht,
+die Figur, die widerspricht, statt zu nicken. Dahinter sitze ich
+und nehme ab, was rausgeht — oder eben nicht. Luna und Nala
+prüfen mit, auf ihre Art. 🐈‍⬛
 
-Dieselbe Scene-Datei erzeugt **Storyboard und Kapitel-Audio** mit Panel-Timing.
-Erzählung, Dialog und Gedanken akustisch getrennt, niemand spawnt,
-Schritte hörbar, Gate statt Bauchgefühl.
+## Die Figuren
 
-```mermaid
-flowchart TD
-    S[Scene-Contract<br/>eine Wahrheit] --> P[Panels / Storyboard]
-    S --> A[Audio Studio<br/>Director · Foley · Musik-Bogen]
-    P --> K[Konsistenz-Gate<br/>Texte identisch?]
-    A --> K
-    K -->|grün| R[Release]
-    K -->|rot| X[nicht ausliefern]
-```
+Vannon, Shinon, Lhytaria, Lillith und Jenova sind keine Maskottchen
+und keine Runtime-IDs mit eigenen Rechten. Es sind Perspektiven,
+mit denen ich denke: der Erbauer, die Dirigentin, die Gestalterin,
+die Kritikerin, die Prüferin. Manchmal streiten sie. Das ist Absicht.
+Ein Echo brauche ich nicht, davon gibt es schon genug —
+meistens höflich, meistens falsch, immer sicher.
 
-> 🎙️ Demo und Code: [`audio/` in der Webkit-Factory](https://github.com/vannon-Art/Webkit-Factory/tree/main/audio)
-> · Einstieg: `npm run audio:story`
+## Meine Muster, leider wiederkehrend
 
-<details>
-<summary><b>Wie die Audio-Pipeline regiert</b> — aufklappen</summary>
+**Fail loud.** Wenn etwas kaputt ist, soll es laut kaputt sein.
+Nicht still, nicht höflich, nicht als grüner Haken mit Fußnote.
+Ein Skip ist kein Erfolg, ein leerer Test kein Beweis,
+und „sollte funktionieren“ ist bei mir kein Status, sondern ein Geständnis.
 
-- Erzähler Zentrum, trocken, nah · Dialog im Raum, Pan je Figur
-- Gedanken eigener Modus: leiser, Musik weg
-- Figuren betreten Szenen hörbar: Tür, Schritte, Funk
-- Musik-Bogen statt Bett: Motiv, Steigerung, Drop, Auflösung
-- Foley nur mit Lizenz-Gate, Katalog-Lücken werden Anfragen, keine Fakes
-- Legacy-TTS Hauptstimme, Piper/Pocket lokal als Ergänzung und Notlösung
+**Never truncate silent.** Was abgeschnitten wird, wird gesagt.
+Kontext, Logs, Geschichte — wer still kürzt, lügt mit Auslassung.
+Das gilt für Tools genauso wie für READMEs, inklusive dieser hier.
 
-</details>
+**Der Evil Twin.** Fast alles bei mir bekommt eine Gegenstimme,
+die nicht glaubt, was die erste behauptet. FalsifyMe war nur ehrlich
+genug, ihn gleich in den Namen zu schreiben. Agenten sind am
+überzeugendsten, wenn sie falsch liegen — also braucht jede Behauptung
+jemanden, dessen Job es ist, sie kaputtzumachen, bevor ich es glaube.
 
----
+**Determinismus als Religion, mit Ausnahmen aus Trotz.**
+Gleiche Eingabe, gleiches Ergebnis, sonst ist es Raten mit besserem
+Marketing. In Spielen heißt das: keine Dark Patterns, kein Pay-to-Win,
+die Welt läuft auch ohne Helden weiter. In Werkzeugen heißt es:
+Der Code ist der Stand, nicht die Erzählung darüber.
 
-## 🕰️ Woher das kommt — die alte Linie
+Und ja, die Akronyme. **PRISM**, weil `console.log` bei dreihundert
+Agenten-Threads einfach wehtut und das Chaos wenigstens hübsch
+aussehen soll, wenn es schon brennt. **PROPSA**, weil ein Projektordner
+als Kontextpaket eine Abkürzung verdient, die man aussprechen kann,
+ohne zu weinen. **DOKI**, der Beobachter, der alles sehen darf
+und nichts blockieren — Autorität ohne Verdict, selten genug.
+**FalsifyMe**, weil „bitte widerlege mich“ als Produktname
+irgendwie ehrlicher klang als „Quality Assurance Suite“.
 
-Auf [vannon091118](https://github.com/vannon091118) liegt die Werkstatt-Historie.
-Nicht poliert, nicht versteckt. Dieselbe Obsession, frühere Formen:
+Ich weiß. Ich weiß es jedes Mal. Ich mache es trotzdem wieder.
 
-```mermaid
-timeline
-    title Werkstatt-Linien
-    Falsifikation : Falsify_Me : karma : DOKI
-    Werkzeuge : propsa : PRISM : godot-acp
-    Simulation : Feed-the-Floor-Bleed : where-we-are : LifeSeedLab
-    Persona : shinon-forge : Shinon_Agent
-    Aktuell : Agent-Factory : Webkit + Audio Studio
-```
+## Haltung statt Methode
 
-### Agenten nicht glauben
+Lokal zuerst, weil meine Maschine kein fremdes Konto braucht.
+Belege statt Prosa. Eine Wahrheit statt paralleler Stände,
+die still auseinanderdriften. Ehrliche Grenzen: Was nicht gebaut ist,
+steht als nicht gebaut da. Was rot ist, geht nicht raus,
+auch nicht mit schöner Erklärung und schon gar nicht mit
+einer Roadmap, die es als Feature verkauft.
 
-| Projekt | Satz dazu |
-|---|---|
-| [Falsify_Me](https://github.com/vannon091118/Falsify_Me) | Read-only Falsifikations-Gateway: Thinker + Evil Twin gegen deine Behauptung, nur dann `VERDICT: WRITE` |
-| [karma](https://github.com/vannon091118/karma) | Runtime-Kernel, der lernt, falsifiziert und sich erklärt. *Memory without lineage is organized gossip.* |
-| [DOKI](https://github.com/vannon091118/DOKI) | Der Beobachter ohne Autorität: darf nie blockieren, nie ein Verdict ändern |
-| [shinon-forge](https://github.com/vannon091118/shinon-forge) | Shinon als Schicht über einer Laufzeit. Kein Autopilot, kein Orakel. „Ich merke mir das. Leider.“ |
+Alte Repos bleiben stehen. Sie sind der Weg, nicht der Makel.
+Wer nur die polierte Version zeigt, lügt über den Anfang —
+und der Anfang war bei mir selten poliert, dafür ehrlich benannt.
 
-### Werkzeuge, die ihre Grenzen selbst auflisten
+## Spuren
 
-| Projekt | Satz dazu |
-|---|---|
-| [propsa / PROPAKT](https://github.com/vannon091118/propsa) | Projektordner wird Kontextpaket. *Fail loud, never truncate silent.* |
-| [PRISM](https://github.com/vannon091118/PRISM) | Agenten-Sessions sichtbar machen, weil `console.log` bei 300+ Threads wehtut |
-| [godot-acp](https://github.com/vannon091118/godot-acp) | Spiele für Agenten fernsteuerbar. Headless ist verboten, Sichtbarkeit ist der Beweis |
+Gerade entsteht hier die [Agent-Factory](https://github.com/vannon-Art/agent-factory) —
+eine lokale Runtime, die Agenten nicht glaubt, sondern prüft —
+und die [Webkit-Factory](https://github.com/vannon-Art/Webkit-Factory),
+eine Webtoon-Engine, aus deren Szenen inzwischen auch Audio wird:
+eine Quelle, zwei Formate. Dazu [factory-assets](https://github.com/vannon-Art/factory-assets),
+das Materiallager dahinter.
 
-### Simulationen statt Helden
-
-<details>
-<summary><b>Spiele und Mods</b> — aufklappen</summary>
-
-- [Feed-the-Floor-Bleed](https://github.com/vannon091118/Feed-the-Floor-Bleed) — tagsüber Bürgermeister, nachts Dungeon Master. Determinismus ist Religion, kein Pay-to-Win.
-- [where-we-are](https://github.com/vannon091118/where-we-are) — Siedlung ohne Ziel und ohne Sieg, die Welt läuft weiter.
-- [rigged-by-design](https://github.com/vannon091118/rigged-by-design) — Lebenssimulation mit ehrlichem Schuldenbuch, kein Echtgeld.
-- [LifeSeedLab](https://github.com/vannon091118/LifeSeedLab) — man kauft nicht, man züchtet: Mendel-Genetik als Tower Defense.
-- Songs-of-Syx-Mods — Wirtschaft, Übersetzungspipeline, Governance, weil ein kleines Problem selten klein bleibt.
-
-</details>
-
----
-
-## 🧭 Arbeitsweise
-
-- **Lokal zuerst.** Was auf meiner Maschine läuft, braucht kein fremdes Konto.
-- **Gates statt Gefühle.** Rot heißt nicht ausliefern, auch nicht mit schöner Erklärung.
-- **Eine Wahrheit.** Eine Quelle, zwei Formate — keine parallelen Stände, die driften.
-- **Determinismus, wo er trägt.** Gleiche Eingabe, gleiches Ergebnis, sonst ist es Raten.
-- **Ehrliche Grenzen.** Was nicht gebaut ist, steht als nicht gebaut da.
-- **Historie sichtbar.** Alte Repos bleiben stehen. Sie sind der Weg, nicht der Makel.
-
-> [!WARNING]
-> Was nur baut, ist nicht fertig. Was geplant ist, ist kein Feature.
-> Was ein Agent behauptet, ist kein Beleg.
-
-> [!NOTE]
-> Figuren wie Vannon, Shinon, Lhytaria, Lillith und Jenova sind
-> redaktionelle Perspektiven, keine Runtime-IDs mit eigenen Rechten.
-> Shinon ist die Oberfläche. Dahinter sitzt ein Mensch, der abnimmt. 🐈‍⬛ Luna und Nala prüfen mit.
+Woher das kommt, liegt auf [vannon091118](https://github.com/vannon091118):
+[FalsifyMe](https://github.com/vannon091118/Falsify_Me) und Karma,
+[PRISM](https://github.com/vannon091118/PRISM) und
+[PROPSA](https://github.com/vannon091118/propsa),
+[DOKI](https://github.com/vannon091118/DOKI), Spiele, Simulationen,
+Mods, bei denen ein kleines Problem selten klein blieb.
+Nicht alles davon ist fertig. Fast nichts davon ist weggeworfen.
+Manches davon hat nur einen Namen und eine Ausrede. Beides steht im Repo.
 
 ---
-
-<div align="center">
 
 *Inhalte mit KI bearbeitet, Abnahme durch Mensch im Hintergrund.*
-*Kein Release-Versprechen, keine Roadmap als Werbung. Der Code ist der Stand.*
+*Kein Release-Versprechen. Der Code ist der Stand, die Historie der Rest.*
+*Und falls hier irgendwo ein Akronym fehlt: Es kommt noch.*
 
 **Never Overly Nice · Never Average** 🦊
-
-</div>

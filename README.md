@@ -1,16 +1,15 @@
-## Hi there 👋
+# Vannon
 
-<!--
-**vannon-Art/vannon-Art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Solo-Entwickler.
 
-Here are some ideas to get you started:
+## Projekte
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Agent-Factory](https://github.com/vannon-Art/agent-factory)** – lokale Agenten-Runtime.
+- **[Webkit-Factory](https://github.com/vannon-Art/Webkit-Factory)** – Webtoon-Engine mit Audio Studio. Eine Quelle, zwei Formate.
+- **[factory-assets](https://github.com/vannon-Art/factory-assets)** – Assets unter CC BY 4.0.
+
+## Arbeitsweise
+
+Lokal, mit Gates, eine Wahrheit.
+
+KI-bearbeitet, menschlich abgenommen.

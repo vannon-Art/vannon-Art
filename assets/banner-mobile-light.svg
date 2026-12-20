@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 488" width="800" height="488" role="img">
+<title>Vannon — Agenten prüfen, Szenen als Bild und Stimme</title>
+<desc>Werkbank mit zwei getrennten Arbeitsblättern: eine Fertig-Behauptung mit rotem Stempel NULL BELEGE, daneben Skriptzeilen mit Zeitstempel 2:17, Panel und Audiowelle. Unten eine Pfote mit weißen Zehen.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.bar{transform-origin:center;transform-box:fill-box;animation:pulse 2.4s ease-in-out 3 both}
+.b2{animation-delay:.15s}.b3{animation-delay:.3s}.b4{animation-delay:.45s}.b5{animation-delay:.6s}
+@keyframes pulse{0%,100%{transform:scaleY(.72)}50%{transform:scaleY(1)}}
+.stamp{transform-origin:center;transform-box:fill-box;animation:stamp .9s ease-out .3s both}
+@keyframes stamp{0%{opacity:0;transform:scale(1.7) rotate(-18deg)}70%{opacity:1;transform:scale(.96) rotate(-9deg)}100%{transform:scale(1) rotate(-9deg)}}
+@media (prefers-reduced-motion: reduce){.bar,.stamp{animation:none}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f7f3ea"/><stop offset="1" stop-color="#eef6f6"/></linearGradient>
+<pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#007a80" fill-opacity=".14"/></pattern></defs>
+<rect width="800" height="488" rx="24" fill="url(#g)" stroke="#007a80" stroke-opacity=".5" stroke-width="2"/>
+<rect width="800" height="488" rx="24" fill="url(#dots)"/>
+<path d="M0 454 H800" stroke="#5b7183" stroke-opacity=".45" stroke-width="6"/>
+<text x="48" y="96" font-size="92" font-weight="bold" letter-spacing="6" fill="#12202b">VANNON</text>
+<text x="48" y="158" font-size="44" font-weight="bold" fill="#007a80">Agenten prüfen.</text>
+<text x="48" y="212" font-size="44" font-weight="bold" fill="#b25e00">Szenen: Bild + Stimme.</text>
+
+<g transform="translate(84 196) scale(1.15)">
+  <rect x="0" y="18" width="210" height="168" rx="14" fill="#ffffff" stroke="#007a80" stroke-opacity=".7" stroke-width="3"/>
+  <rect x="22" y="42" width="150" height="52" rx="26" fill="#f4e3d0" stroke="#12202b" stroke-width="3"/>
+  <text x="97" y="78" font-size="30" font-weight="bold" text-anchor="middle" fill="#12202b">Fertig!</text>
+  <g class="stamp" transform="rotate(-9 105 140)">
+    <rect x="18" y="118" width="174" height="44" rx="6" fill="none" stroke="#c92a2a" stroke-width="5"/>
+    <text x="105" y="149" font-size="24" font-weight="bold" letter-spacing="1" textLength="158" lengthAdjust="spacingAndGlyphs" text-anchor="middle" fill="#c92a2a">NULL BELEGE</text>
+  </g>
+  <path d="M238 10 V196" stroke="#5b7183" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".8"/>
+  <rect x="266" y="18" width="170" height="168" rx="14" fill="#f4e3d0" stroke="#12202b" stroke-width="4"/>
+  <g stroke="#5b7183" stroke-width="7" stroke-linecap="round">
+    <path d="M288 52h92M288 76h120M288 100h70"/>
+  </g>
+  <path d="M288 128h44M356 128h52" stroke="#b25e00" stroke-width="7" stroke-linecap="round"/>
+  <rect x="282" y="138" width="138" height="34" rx="17" fill="none" stroke="#12202b" stroke-width="3"/>
+  <text x="351" y="162" font-size="22" font-weight="bold" text-anchor="middle" fill="#12202b">2:17</text>
+  <g transform="translate(438 52)" stroke="#b25e00" stroke-width="10" stroke-linecap="round">
+    <path class="bar b1" d="M8 52v36"/><path class="bar b2" d="M36 32v76"/><path class="bar b3" d="M64 12v116"/><path class="bar b4" d="M92 38v64"/><path class="bar b5" d="M120 58v24"/>
+  </g>
+  <g transform="translate(482 176) scale(1.05)">
+    <ellipse cx="22" cy="24" rx="20" ry="16" fill="#12202b" stroke="#8aa3b2" stroke-width="2"/>
+    <circle cx="2" cy="4" r="7" fill="#ffffff" stroke="#12202b" stroke-width="2"/>
+    <circle cx="18" cy="-4" r="7" fill="#ffffff" stroke="#12202b" stroke-width="2"/>
+    <circle cx="34" cy="-3" r="7" fill="#ffffff" stroke="#12202b" stroke-width="2"/>
+    <circle cx="47" cy="7" r="6" fill="#ffffff" stroke="#12202b" stroke-width="2"/>
+  </g>
+</g>
+</svg>
